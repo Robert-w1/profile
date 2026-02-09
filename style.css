@@ -1,0 +1,74 @@
+h1, h2, h3 {
+  font-family: Roboto;
+  color: #1b4332;
+}
+
+h1 {
+  font-size: 18pt;
+  letter-spacing: 3px;
+}
+
+h2 {
+  font-size: 14pt;
+}
+
+.container {
+  margin-top: 40px;
+}
+
+.card {
+  background-color: white;
+  width: 600px;
+  padding: 30px;
+  margin: 0 auto;
+  margin-bottom: 20px;
+  border-radius: 4px;
+  box-shadow: 0 10px 30px rgba(0,0,0,.1);
+}
+
+.img-circle {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+}
+
+.list-inline > li {
+  display: inline-block;
+  padding: 0px 20px;
+}
+
+.list-inline {
+  list-style: none;
+  padding-left: 0px;
+  margin: 0;
+}
+
+.icon-medium {
+  font-size: 40pt;
+}
+
+body {
+  background-color: #fafffb;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #081c15;
+  font-size: 12pt;
+  line-height: 1.6;
+  text-align: center;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a {
+    color: #2d6a4f;
+    transform: translateY(0);
+    transition: color 0.3s ease, transform 0.3s ease;
+  }
+}
+
+a:hover {
+  color: #081c15;
+  transform: translateY(-2px);
+}
+
+a:focus {
+  outline: 2px solid #081c15;
+}
